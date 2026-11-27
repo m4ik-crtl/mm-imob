@@ -1,0 +1,6 @@
+# Prévia conceitual independente — bloqueia indexação em buscadores.
+# Ao publicar como site oficial da MM Imob, substitua por:
+# User-agent: *
+# Allow: /
+User-agent: *
+Disallow: /
